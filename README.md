@@ -53,6 +53,8 @@ A one-page interactive dashboard with KPI cards, Category and Region slicers, pr
   <img src="https://img.shields.io/badge/SQL-blue" alt="SQL">
   <img src="https://img.shields.io/badge/Power%20BI-yellow" alt="Power BI">
   <img src="https://img.shields.io/badge/Excel-green" alt="Excel">
+  <img src="https://img.shields.io/badge/DAX-orange" alt="DAX">
+  <img src="https://img.shields.io/badge/Power%20Query-darkgreen" alt="Power Query">
 </p>
 
 #### Programming & Automation

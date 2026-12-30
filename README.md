@@ -14,6 +14,7 @@
 
 ## 🚀 About Me 
 I turn raw data into clear answers you can act on.
+
 I'm a Data Analyst skilled in Power BI, Excel and SQL, with foundational Python knowledge. My background in Science Laboratory Technology, Biochemistry and Quality Control taught me to check carefully before trusting a result. I'm also studying Medical Laboratory Science, and I'm keen on health and business analytics.
 Outside data, I enjoy good music, football and learning from analysts around the world.
 

@@ -25,7 +25,7 @@ Outside data, I enjoy good music, football and learning from analysts around the
 ## 🔭 Featured Projects
 
 - **Project A:** Building a Fleet Operational Performance Interactive Dashboard in Power BI 
-- **Project B:** Sales Performance interactive Dashboard in Excel
+- **Project B:** Sales Performance Interactive Dashboard in Excel
 
 ## 🌱 Currently Learning 
 
@@ -41,18 +41,16 @@ Outside data, I enjoy good music, football and learning from analysts around the
 <p>
   <!-- 💡 Go to Shields.io to create your own badges -->
   <img src="https://img.shields.io/badge/SQL-blue" alt="SQL">
-  <img src="https://img.shields.io/badge/Power%20BI-Advanced-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI Skill Badge">
-  <img src="https://img.shields.io/badge/Excel-Advanced-217346?style=flat&logo=microsoft-excel&logoColor=white" alt="Excel Skill Badge">
+  <img src="https://img.shields.io/badge/Power%20BI-yellow" alt="Power BI">
+  <img src="https://img.shields.io/badge/Excel-green" alt="Excel">
 </p>
 
 #### Programming & Automation
 <p>
-   <img src="https://img.shields.io/badge/Python-blue" alt="Python">
+  <img src="https://img.shields.io/badge/Python-blue" alt="Python">
 </p>
- 
+
 #### Business Intelligence & Analytics
 <p>
-  <img src="https://img.shields.io/badge/Statistical%20Analysis-Experienced-4ECDC4?style=flat" alt="Statistical Analysis Skill Badge">
-  <img src="https://img.shields.io/badge/Predictive%20Modeling-Intermediate-45B7D1?style=flat" alt="Predictive Modeling Skill Badge">
-  <img src="https://img.shields.io/badge/KPI%20Development-Experienced-96CEB4?style=flat" alt="KPI Development Skill Badge">
+  <img src="https://img.shields.io/badge/KPI%20Development-teal" alt="KPI Development">
 </p>

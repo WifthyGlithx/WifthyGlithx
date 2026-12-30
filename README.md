@@ -13,11 +13,9 @@
 </p>
 
 ## 🚀 About Me 
-I'm a Data Analyst with academic background in Science Laboratory Technology, Biochemistry and Medical Laboratory Science. I combine scientific thinking with data Analytics to make businesses make sense of data, uncover insights, and make better decisions.
-
-My focus is on transforming data into clear, actionable insights through data analysis and visualization, with a growing interest in healthcare, business, and life sciences analytics, automating repetitive tasks to free up teams for more interesting problems, and creating models that help businesses plan for the future.
-
-When I'm not working with data, I enjoy listening to good music, watching football, learning from other analyst around the globe. And most importantly, I love the moment when data reveals something new and useful.
+I turn raw data into clear answers you can act on.
+I'm a Data Analyst skilled in Power BI, Excel and SQL, with foundational Python knowledge. My background in Science Laboratory Technology, Biochemistry and Quality Control taught me to check carefully before trusting a result. I'm also studying Medical Laboratory Science, and I'm keen on health and business analytics.
+Outside data, I enjoy good music, football and learning from analysts around the world.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
 ### [🏆 Check Out My Full Portfolio Website](https://WifthyGlithx.github.io/)

@@ -25,9 +25,11 @@ Outside data, I enjoy good music, football and learning from analysts around the
 ## 🔭 Featured Projects
 
 **Fleet Operational Performance Dashboard (Power BI)**
+
 Four interactive pages (Overview, Fleet, Logistics and Safety) tracking utilisation, downtime and mileage across three years of data.
 
 **Sales Performance Dashboard (Excel)**
+
 A one-page interactive dashboard with KPI cards, Category and Region slicers, profit by product and revenue by sales rep.
 
 ## 💡 What I Do

@@ -24,8 +24,18 @@ Outside data, I enjoy good music, football and learning from analysts around the
       
 ## 🔭 Featured Projects
 
-- **Project A:** Building a Fleet Operational Performance Interactive Dashboard in Power BI 
-- **Project B:** Sales Performance Interactive Dashboard in Excel
+**Fleet Operational Performance Dashboard (Power BI)**
+Four interactive pages (Overview, Fleet, Logistics and Safety) tracking utilisation, downtime and mileage across three years of data.
+
+**Sales Performance Dashboard (Excel)**
+A one-page interactive dashboard with KPI cards, Category and Region slicers, profit by product and revenue by sales rep.
+
+## 💡 What I Do
+
+- Clean and validate raw data with Power Query
+- Build DAX measures and KPIs
+- Design interactive dashboards in Power BI and Excel
+- Explain findings in plain language
 
 ## 🌱 Currently Learning 
 
